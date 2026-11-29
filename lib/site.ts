@@ -26,11 +26,11 @@ export type Work = PhotoSlot & {
 }
 
 export const site = {
-  name: "Jarvis",
-  title: "Jarvis — 摄影",
-  description: "Jarvis 的摄影作品集：人像、街头与旅途中的风景。",
+  name: "Alex Rivera",
+  title: "Alex Rivera — 摄影",
+  description: "Alex Rivera 的摄影作品集：人像、街头与旅途中的风景。",
   // TODO: 替换为对外使用的邮箱
-  email: "studio@example.com",
+  email: "hello@example.com",
   location: "常驻上海 · 可外地拍摄",
   responseTime: "通常在两个工作日内回复",
 }
@@ -134,14 +134,14 @@ export const works: Work[] = [
 export const portrait: PhotoSlot = {
   id: "P10",
   src: null,
-  alt: "Jarvis 的个人照",
+  alt: "Alex Rivera 的个人照",
   ratio: "4/5",
 }
 
 export const about = {
   // TODO: 按真实经历改写
   paragraphs: [
-    "我是 Jarvis，一名常驻上海的摄影师。拍照十年，最初只是为了记住走过的地方，后来发现自己更在意的是镜头前的人。",
+    "我是 Alex Rivera，一名常驻上海的摄影师。拍照十年，最初只是为了记住走过的地方，后来发现自己更在意的是镜头前的人。",
     "我喜欢自然光，喜欢等待——等一个人放松下来，等光线落到合适的位置。比起摆出来的画面，我更想留下那些真实发生过的瞬间。",
   ],
   subjects: [
