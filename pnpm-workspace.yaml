@@ -1,5 +1,9 @@
 packages: []
 
+# pnpm 11+ 不再从 .npmrc 读取 engine-strict，必须写在这里。
+# 让 package.json 的 engines.node (>=22) 在安装时强制生效。
+engineStrict: true
+
 allowBuilds:
   sharp: true
   unrs-resolver: true
