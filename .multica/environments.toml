@@ -1,0 +1,5 @@
+# 本地预览环境：在仓库目录运行 `multica env start web`
+[environments.web]
+label = "Web 预览"
+start = "pnpm install --frozen-lockfile && pnpm exec next dev --port $MULTICA_PORT"
+ttl = "24h"
