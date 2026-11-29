@@ -17,7 +17,7 @@ export type PhotoSlot = {
   ratio: "3/2" | "2/3" | "4/5" | "5/4" | "16/9" | "1/1"
 }
 
-export type Work = PhotoSlot & {
+type Work = PhotoSlot & {
   title: string
   place: string
   year: string
@@ -152,7 +152,7 @@ export const about = {
   ],
 }
 
-export type Plan = {
+type Plan = {
   name: string
   price: string
   unit: string
