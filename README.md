@@ -1,4 +1,4 @@
-# Jarvis — 摄影作品集
+# Alex Rivera — 摄影作品集
 
 单页作品集网站：Next.js 16 + Tailwind CSS v4 + shadcn/ui（模板 `--preset b5rR41Mtnc --template next`）。
 
@@ -44,6 +44,6 @@ pnpm lint && pnpm typecheck
 
 在 `lib/site.ts` 里搜索 `TODO`：
 
-- `site.email`：目前是占位的 `studio@example.com`
+- `site.email`：目前是占位的 `hello@example.com`
 - `about.paragraphs`、`site.location`：示例简介与所在城市
 - `plans`、`pricingNotes`：示例价格与说明
