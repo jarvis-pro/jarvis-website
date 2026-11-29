@@ -1,17 +1,46 @@
-import { Geist, Geist_Mono, Outfit, Oxanium } from "next/font/google"
+import type { Metadata } from "next"
+import {
+  Cormorant_Garamond,
+  Geist_Mono,
+  Inter,
+  Noto_Serif_SC,
+} from "next/font/google"
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@/lib/utils";
+import { site } from "@/lib/site"
+import { cn } from "@/lib/utils"
 
-const oxaniumHeading = Oxanium({subsets:['latin'],variable:'--font-heading'});
-
-const outfit = Outfit({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
+// 标题：Cormorant Garamond 负责拉丁字母与数字，中文字形回落到 Noto Serif SC
+const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  variable: "--font-mono",
+  weight: ["400", "500"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
 })
+
+const notoSerifSC = Noto_Serif_SC({
+  weight: ["400", "500"],
+  variable: "--font-noto-serif-sc",
+  preload: false,
+})
+
+// 正文：Inter + 系统中文黑体
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+})
+
+// 图注、编号等元信息
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  variable: "--font-geist-mono",
+})
+
+export const metadata: Metadata = {
+  title: site.title,
+  description: site.description,
+}
 
 export default function RootLayout({
   children,
@@ -20,12 +49,18 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="zh-CN"
       suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", outfit.variable, oxaniumHeading.variable)}
+      className={cn(
+        "scroll-smooth antialiased",
+        cormorant.variable,
+        notoSerifSC.variable,
+        inter.variable,
+        geistMono.variable
+      )}
     >
       <body>
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider defaultTheme="light">{children}</ThemeProvider>
       </body>
     </html>
   )
