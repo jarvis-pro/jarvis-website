@@ -86,7 +86,7 @@ function SiteHeader() {
       <Container className="flex h-16 items-center justify-between">
         <a
           href="#top"
-          className="font-heading text-2xl tracking-wide"
+          className="font-heading text-xl tracking-wide whitespace-nowrap min-[360px]:text-2xl"
           aria-label={`${site.name}，回到顶部`}
         >
           {site.name}
